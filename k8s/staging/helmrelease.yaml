@@ -59,7 +59,7 @@ spec:
       - name: REDIS_MAPPINGS_SENTINEL_SERVICE_NAME
         value: mymaster
     infisicalSecret:
-      enabled: true
+      enabled: false
       secretName: cerbos-authz-secrets
       projectSlug: identidade-carioca-authz
       envSlug: stg

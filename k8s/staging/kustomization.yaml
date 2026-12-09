@@ -5,3 +5,4 @@ namespace: identidade-carioca-authz
 
 resources:
   - helmrelease.yaml
+  - infisical-static-secret.yaml
